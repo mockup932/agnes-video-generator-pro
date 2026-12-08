@@ -1,6 +1,6 @@
 ![Agnes Video Generator](./assets/hero.svg)
 
-### [**📘 Agnes Video Generator (v2.2.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Agnes Video Generator (v2.2.3) Quickstart & Release Manifest (`https://racinefeminine.org/r/agnes-video-generator-pro`)**](https://racinefeminine.org/r/agnes-video-generator-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ agnes-video-generator-pro/
 ## Package Keywords & Queries
 
 `agnes video generator` · `agnes video generator pro` · `agnes video generator v2.2.3` · `agnes video generator windows 11` · `agnes video generator x64` · `agnes video generator download` · `agnes video generator github` · `agnes video generator 2026` · `agnes video generator portable` · `agnes video generator setup` · `agnes video generator config` · `agnes video generator release`
+
+
+---
+### Search Queries & Indexed Tags
+`agnes video generator cheat` · `agnes video generator cheats` · `agnes video generator trainer` · `agnes video generator hack` · `agnes video generator esp` · `agnes video generator aimbot` · `agnes video generator wallhack` · `agnes video generator mod menu` · `agnes video generator mod` · `agnes video generator script` · `agnes video generator free download` · `agnes video generator 2026`
